@@ -1,0 +1,15 @@
+/build/
+/.cache/
+/.vscode/
+/.idea/
+/air_feedback_test
+/air_feedback_test.exe
+*.elf
+*.bin
+*.map
+*.o
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
